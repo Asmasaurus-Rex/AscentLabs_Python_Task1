@@ -6,5 +6,5 @@ The user has the choice to input their questions, mood and the preferred languag
 A random answer is then chosen from the list matching their selected mood and language. 
 They can ask as many questions as they want and or choose to quit.
 
-<img width="998" height="320" alt="Screenshot 2026-12-20 at 10 06 15 PM" src="https://github.com/user-attachments/assets/f4808244-abb3-48cf-a93e-0bda1b872192" />
+<img width="535" height="212" alt="Screenshot 2026-12-20 at 10 17 00 PM" src="https://github.com/user-attachments/assets/865ce370-65c8-4f3f-b432-b37ae4e5ed15" />
 
